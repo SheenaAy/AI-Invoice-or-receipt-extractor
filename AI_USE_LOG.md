@@ -33,12 +33,21 @@ This document logs all interactions with AI assistants and tools during the arch
 
 ---
 
-### Entry 4: Evaluation Suite Scoring Engine
-- **Date**: 2027-01-20
-- **AI Tool Used**: Claude Code Assistant (`claude-3-7-sonnet-20250219`)
-- **Prompt / Request**: "Generate an automated script to compute field-level precision, recall, F1, and exact match rates."
-- **Output Received**: Metric calculation function in `evals/metrics.py`.
-- **Action Taken**: Accepted after verifying formulas against standard scikit-learn metrics.
+### Entry 4: API Key
+- **Date**: 2026-12-28
+- **AI Tool Used**: Claude Sonnet 5.6 
+- **Prompt / Request**: "How to track tokens of API key."
+- **Output Received**: Step by step details fetched and shared.
+- **Action Taken**: Accepted.
+
+---
+
+### Entry 5: Block secrets from git
+- **Date**: 2026-12-28
+- **AI Tool Used**: Claude Sonnet 5.6 
+- **Prompt / Request**: "How to block secrets from git."
+- **Output Received**: Step by step details fetched and shared.
+- **Action Taken**: Accepted.
 
 ---
 
