@@ -1,4 +1,4 @@
-# AI Development & Usage Log (R9 Compliance)
+# AI Development & Usage Log
 
 This document logs all interactions with AI assistants and tools during the architecture, coding, and evaluation phases of the project.
 
