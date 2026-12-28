@@ -6,25 +6,34 @@ This document logs all interactions with AI assistants and tools during the arch
 
 ## Log Entries
 
-### Entry 1: Schema Design & Validation Rules
-- **Date**: 2027-01-10
-- **AI Tool Used**: Claude Code Assistant (`claude-3-7-sonnet-20250219`)
-- **Prompt / Request**: "Draft a Pydantic V2 extraction model for invoices including vendor, date, line items, tax, and total."
-- **Output Received**: Initial code structure for `src/schema.py`.
-- **Action Taken**: Accepted with additions. Added custom parsing for multi-format invoice dates.
+### Entry 1: "Definition of Done" List Generation
+- **Date**: 2026-12-28
+- **AI Tool Used**: Claude Sonnet 5.6 
+- **Prompt / Request**: "Create a simple to-do list like a definition of done to follow in order to complete this project based on the information provided. Do not create any documents yet. I only need a checklist or DoD of sorts for my personal tracking."
+- **Output Received**: A Check-list to complete the project.
+- **Action Taken**: Accepted as is and started creating docs one by one.
 
 ---
 
-### Entry 2: Custom MCP Server Tools
-- **Date**: 2027-01-15
-- **AI Tool Used**: Claude Code Assistant (`claude-3-7-sonnet-20250219`)
-- **Prompt / Request**: "Write a Python FastMCP server exposing tools for arithmetic validation and database writing."
-- **Output Received**: FastMCP tool wrappers in `mcp_server/server.py`.
-- **Action Taken**: Accepted. Added SQLite database rollback logic.
+### Entry 2: Template for AI use logs file for github
+- **Date**: 2026-12-28
+- **AI Tool Used**: Claude Sonnet 5.6 
+- **Prompt / Request**: "Create a sample AI_USE_LOG.md as per the requirements, with dummy entries"
+- **Output Received**: Template for the AI use logs. 
+- **Action Taken**: Accepted. 
 
 ---
 
-### Entry 3: Evaluation Suite Scoring Engine
+### Entry 3: Template for Readme file for github
+- **Date**: 2026-12-28
+- **AI Tool Used**: Claude Sonnet 5.6 
+- **Prompt / Request**: "Create a sample readme.md for this projects requirements with placeholders for my info"
+- **Output Received**: Sample Readme doc. 
+- **Action Taken**: Accepted.
+
+---
+
+### Entry 4: Evaluation Suite Scoring Engine
 - **Date**: 2027-01-20
 - **AI Tool Used**: Claude Code Assistant (`claude-3-7-sonnet-20250219`)
 - **Prompt / Request**: "Generate an automated script to compute field-level precision, recall, F1, and exact match rates."
@@ -33,6 +42,6 @@ This document logs all interactions with AI assistants and tools during the arch
 
 ---
 
-## Summary of Contributions
+## Summary of Contributions (To be updated)
 - **AI Generated**: ~35% (Initial model schemas, boilerplate decorators, metric math functions)
 - **Developer Written**: ~65% (Vision prompt engineering, HITL CLI interface, evaluation data synthesis, integration testing)
